@@ -15,6 +15,13 @@
   overlays = import ./overlays; # nixpkgs overlays
 
   example-package = pkgs.callPackage ./pkgs/example-package { };
+  simplex-chat = pkgs.callPackage ./pkgs/simplex-chat { };
+  smp-server = pkgs.callPackage ./pkgs/smp-server { };
+  html2markdown = pkgs.callPackage ./pkgs/html2markdown { };
+  gh-paradrop = pkgs.callPackage ./pkgs/gh-paradrop { };
+  npgsqlrest = pkgs.callPackage ./pkgs/npgsqlrest { };
+  aphotos = pkgs.callPackage ./pkgs/aphotos { };
+  iventoy = pkgs.callPackage ./pkgs/iventoy { };
   # some-qt5-package = pkgs.libsForQt5.callPackage ./pkgs/some-qt5-package { };
   # ...
 }
